@@ -1,5 +1,5 @@
 
-# Hi, I'm Anish Kumar! 👋
+# Hi, I'm Anish! 👋
 
 ### Aspiring Data Analyst | SQL | Power BI | Excel | Python
 
