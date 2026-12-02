@@ -1,16 +1,30 @@
-## Hi there 👋
 
-<!--
-**anish7303/anish7303** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Anish Kumar! 👋
 
-Here are some ideas to get you started:
+### Aspiring Data Analyst | SQL | Power BI | Excel | Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I'm passionate about Data Analytics and transforming raw data into meaningful business insights.
+
+### 🛠️ Technical Skills
+- SQL – Data Querying & Analysis
+- Power BI – Dashboards & Visualization
+- Advanced Excel – Data Cleaning & Reporting
+- Python – Data Analysis & Automation
+
+### 📊 Areas of Interest
+- Data Analytics
+- Data Visualization
+- ETL Processes
+- Business Intelligence
+
+### 🎯 Career Goal
+To build a career as a Data Analyst and contribute to data-driven business decisions.
+
+### 🤝 Connect With Me
+- LinkedIn: Add your LinkedIn URL
+- GitHub: https://github.com/anish7303
+
+---
+⭐ Always Learning | Always Growing
